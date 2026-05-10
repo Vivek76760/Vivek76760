@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Vivek 👋
 
-<!--
-**Vivek76760/Vivek76760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full-Stack Developer | Python & Flutter Expert
+I build high-performance tools for social utility, education, and AI-driven research.
 
-Here are some ideas to get you started:
+- **Current Focus:** Optimizing RAG (Retrieval-Augmented Generation) pipelines for scientific data.
+- **Expertise:** Python, Flutter, Firebase, and FastAPI.
+- **Projects:** - **Jana Samasya:** A citizen-centric grievance reporting platform for India.
+  - **Isaac:** Contributor to AI-native research workspaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### 🛠️ Technical Skills
+- **Languages:** Python (Automation, Data Cleaning), Dart (Flutter)
+- **AI/ML:** RAG Pipeline Optimization, LangChain integration
+- **Backend:** Firebase, FastAPI, PostgreSQL
+- **Tools:** GitHub Actions, Git, Python-based Business Automation
