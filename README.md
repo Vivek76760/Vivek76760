@@ -1,16 +1,27 @@
-# Hi, I'm Vivek 👋
+# Hi there, I'm Vivek! 👋
 
-### 🚀 Full-Stack Developer | Python & Flutter Expert
-I build high-performance tools for social utility, education, and AI-driven research.
-
-- **Current Focus:** Optimizing RAG (Retrieval-Augmented Generation) pipelines for scientific data.
-- **Expertise:** Python, Flutter, Firebase, and FastAPI.
-- **Projects:** - **Jana Samasya:** A citizen-centric grievance reporting platform for India.
-  - **Isaac:** Contributor to AI-native research workspaces.
+I am a software developer passionate about building impactful digital solutions and open-source ecosystems. I specialize in full-stack mobile development using the **Flutter framework** and **Dart**, alongside creating custom backend architectures.
 
 ---
-### 🛠️ Technical Skills
-- **Languages:** Python (Automation, Data Cleaning), Dart (Flutter)
-- **AI/ML:** RAG Pipeline Optimization, LangChain integration
-- **Backend:** Firebase, FastAPI, PostgreSQL
-- **Tools:** GitHub Actions, Git, Python-based Business Automation
+
+## 🚀 Active Open-Source Projects
+
+*   **🇮🇳 [BhashaCode](https://github.com/Vivek76760/BhashaCode)**: A multi-lingual system programming language engine designed to break the English barrier in tech education across India. It allows developers to write code natively in Hindi, Tamil, Telugu, and more!
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+*   **Frontend / Mobile:** Flutter, Dart
+*   **Backend & Databases:** Firebase (Auth, Firestore, Storage), Python
+*   **Version Control:** Git & GitHub
+
+---
+
+## 🤝 Let's Collaborate!
+
+I am heavily invested in open-source development and building localized tools. 
+*   If you want to contribute to **BhashaCode** by adding your regional mother tongue keywords, check out my repository's open issues!
+*   📫 Reach out if you want to chat about Flutter development, compiler loops, or tech accessibility.
+
+*“Empowering the next generation of developers, one regional language at a time.”*
